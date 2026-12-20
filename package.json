@@ -1,0 +1,9 @@
+{
+  "name": "soul-restaurant",
+  "version": "1.0.0",
+  "description": "Soul Restaurant — all-you-can-eat Caribbean/Latin/soul buffet, 144 Washington Ave, Albany NY — static site + contact relay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
